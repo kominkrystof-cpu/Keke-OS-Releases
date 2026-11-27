@@ -1,0 +1,6 @@
+# Large binaries — do not commit to git. Upload via GitHub Releases instead.
+downloads/latest/kekeos.iso
+downloads/latest/keke-rootfs.img
+*.iso
+*.img
+*.tar.xz

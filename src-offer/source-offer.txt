@@ -1,0 +1,27 @@
+Keke OS — Source Code Offer
+===========================
+
+In accordance with GPLv2 section 3, the author offers complete
+corresponding source code for the modified Linux kernel distributed with
+Keke OS.
+
+## What is covered
+
+- Modified Linux kernel with Keke syscall #472 and `/dev/kekeos`
+- Distributed as `linux-7.1.2-keke.tar.xz` via GitHub Releases
+- License: GNU GPLv2
+
+## What is NOT covered
+
+- Keke OS userspace (`keke-src/`): Proprietary, all rights reserved
+- Arch packages: their own upstream licenses
+
+## How to request source
+
+The complete corresponding source for the modified kernel is available
+in the GitHub Releases of this repository. No written offer is required.
+
+If you have questions or need assistance, contact:
+
+Kryštof Komín
+komin.krystof@gmail.com
